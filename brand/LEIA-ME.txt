@@ -1,0 +1,11 @@
+Pasta reservada para a logomarca e o mascote definitivos do Estudo Offline.
+
+Enquanto a marca final não existir, o app usa o ícone atual (icons/icon-192.png)
+no lugar do mascote: boas-vindas, dicas, estados vazios e pequenas conquistas.
+
+Quando a marca estiver pronta:
+1. Coloque aqui a imagem do mascote em PNG quadrado com fundo transparente (512 x 512), com o nome mascote.png.
+2. Em css/app.css, troque a linha  :root{--mascot:url(../icons/icon-192.png)}
+   por                            :root{--mascot:url(../brand/mascote.png)}
+3. Acrescente './brand/mascote.png' à lista FILES de sw.js e mude a VERSION.
+Nenhuma outra mudança de código é necessária.
