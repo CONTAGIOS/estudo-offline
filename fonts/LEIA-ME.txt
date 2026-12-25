@@ -1,0 +1,1 @@
+Fonte Inter (Regular, SemiBold, Bold) em .woff, licença SIL OFL em LICENSE-Inter.txt.

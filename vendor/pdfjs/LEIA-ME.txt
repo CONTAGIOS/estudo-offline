@@ -1,0 +1,1 @@
+pdf.js 6.2.108 (legacy): pdf.min.mjs e pdf.worker.min.mjs, licença Apache 2.0 em LICENSE.
