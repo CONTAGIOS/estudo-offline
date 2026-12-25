@@ -1,5 +1,5 @@
 // Service worker: guarda o esqueleto do app para funcionar offline.
-const VERSION = 'estudo-v1.1.0';
+const VERSION = 'estudo-v1.1.1';
 const FILES = [
   './', './index.html', './manifest.json', './css/app.css',
   './js/app.js', './js/db.js', './js/text.js', './js/chapters.js', './js/pack.js', './js/verify.js',
