@@ -63,6 +63,8 @@ export async function importPdf(file, { extract, sha256, identify }, onProgress)
     t.objectStore('pdfs').put({ bookId: who.id, blob: new Blob([buffer], { type: 'application/pdf' }) });
     const ps = t.objectStore('pages');
     pages.forEach((text, i) => ps.put({ bookId: who.id, page: i + 1, text, norm: norm(text) }));
+    // PDF novo com menos páginas que o anterior: apaga as páginas que sobraram
+    for (let n = pages.length + 1; n <= (existing?.pages || 0); n++) ps.delete([who.id, n]);
   });
   normCache.delete(who.id);
   const v = await reverify(who.id);
